@@ -5,23 +5,21 @@ permalink: /
 <div class="hero-wrapper">
   <img src="/images/pano1.JPG" alt="Sunset over taubate." class="hero-image">
   <div class="hero-title">
-    <h1>We are living in a Critical Moment.</h1>
+    <h1>The climate crisis is worth worrying about.</h1>
   </div>
 </div>
 
 <br>
 
-**The crises facing us are numerous:** ecological collapse, a new gilded age, genocide funded by our tax dollars, state-sponsored violence against immigrants, the rise of technofeudalism, and so many other horrors.
+**We didn't choose to be born in this time of record-breaking weather and mind-boggling political cowardice.** We didn’t choose the Capitalist economic system, which has devoured the world’s mountains, forests, and oceans to create TVs, toothpicks, and tinned fish. And yet it is we who will suffer the consequences of unrestrained growth.
 
-It’s hard to face all this without falling apart, or turning a blind eye. 
+It’s perfectly natural to be worried about this state of affairs. And it’s perfectly reasonable to do everything in your power to avoid thinking about it. Who wouldn’t want to pursue endless distractions when faced with this reality? 
 
-But it’s also not enough to simply witness these things, and to have the right opinions about them. We need skills for staying grounded while confronting these issues. We need to resist the solipsism of Capitalism and learn how to be in community with each other. It’s not enough to be on the right side of history. We have a moral duty to win.
+But distraction doesn’t make you feel good. It only makes you numb. And the worry you ignore doesn’t go away. It just slinks off into a dark corner of your mind, scheming up new ways to get your attention. The coral reefs may be dying, but the TikToks and reels are thriving!
 
-The goal of this project is to empower people who are rising to the occasion of this critical moment. I want to teach you the techniques of mindfulness meditation so that you can organize your communities from a place of stability, confidence, and resilience; so that you can see the world and its problems with clarity and without bias; and so that you can notice the ways in which systems have socialized you, and become more in tune with your core values. 
+There is another option, the road less traveled: 
+You could give your full attention to this critical moment. 
 
-A future where we win starts now, in the critical moment.   
-
-<h5><a href="https://thecriticalmoment.org/introducing-the-critical-moment/">Read the Introduction</a></h5>
 
 <br>
 
