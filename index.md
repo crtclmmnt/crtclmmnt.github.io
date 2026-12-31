@@ -25,7 +25,7 @@ There is another option, the road less traveled:
 <h5><a href="https://thecriticalmoment.org/offerings/leftsit/">Join the weekly sit<br><span style="font-size: 18px; line-height: 1;">Wednesdays @ 7:00 am PST</span></a></h5>
 
 <div style="display: flex; flex-direction: column; max-width: 500px; margin: 0 auto; gap: 15px; align-items: stretch;">
-  <a href="https://thecriticalmoment.org/videomeditations#tenminutes/" class="btn-large"><span style="font-size: 28px; line-height: 1;">Try a 10-minute meditation</span><br><span style="font-size: 22px; line-height: 1;">Wednesdays @ 7:00 am PST</span></a>
+  <a href="https://thecriticalmoment.org/videomeditations#tenminutes/" class="btn-large"><span style="font-size: 28px; line-height: 1;">Try a 10-minute meditation</span></a>
   <a href="https://thecriticalmoment.org/offerings/leftsit/" class="btn-large"><span style="font-size: 28px; line-height: 1;">Join the weekly sit</span><br><span style="font-size: 22px; line-height: 1;">Wednesdays @ 7:00 am PST</span></a>
   <a href="https://thecriticalmoment.org/offerings/meditation-for-liberation/" class="btn-large"><span style="font-size: 28px; line-height: 1;">Meditation for Liberation</span><br><span style="font-size: 22px; line-height: 1;">Free Workshops</span></a>
   <a href="https://thecriticalmoment.org/offerings/personal-instruction/" class="btn-large"><span style="font-size: 28px; line-height: 1;">Personal Instruction</span><br><span style="font-size: 22px; line-height: 1;">Sliding-Scale Workshops & Instruction</span></a>
